@@ -12,6 +12,11 @@ const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+    apple: "/favicon.svg",
+  },
   title: {
     default: `${SITE_NAME} — Vijayawada Taxi, Mini Bus & Tour Packages`,
     template: `%s | ${SITE_NAME}`,

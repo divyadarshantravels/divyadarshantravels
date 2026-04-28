@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Divya Darshan Travels favicon">
+  <defs>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0a0a0a" />
+  <circle cx="32" cy="22" r="14" fill="url(#sunset)" />
+  <path d="M8 51c6-5 14-7 24-7s18 2 24 7" stroke="#e5e7eb" stroke-width="3" fill="none" stroke-linecap="round" />
+  <rect x="18" y="27" width="28" height="14" rx="4" fill="#111827" stroke="#f3f4f6" stroke-width="2" />
+  <rect x="21" y="30" width="8" height="5" rx="1.5" fill="#93c5fd" />
+  <rect x="31" y="30" width="12" height="5" rx="1.5" fill="#bfdbfe" />
+  <circle cx="24" cy="43" r="3" fill="#f3f4f6" />
+  <circle cx="40" cy="43" r="3" fill="#f3f4f6" />
+</svg>
